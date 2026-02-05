@@ -1,0 +1,14 @@
+[
+  {
+    "barcode": "4607031101148",
+    "quantity": 1,
+    "weight": null,
+    "serial": [
+      {
+        "serial": "5Mbl3,J&cdBSb",
+        "gs1code": "\u001d0104607031101148215Mbl3,J&cdBSb\u001d93GL0l",
+        "quantity": 1
+      }
+    ]
+  }
+]

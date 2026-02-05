@@ -1,0 +1,554 @@
+{
+  "id": 564768344,
+  "codeFounded": true,
+  "checkResult": true,
+  "code": "0104607031101148215Mbl3,J&cdBSb\u001d93GL0l",
+  "checkDate": 1770265418172,
+  "category": "water",
+  "salePointData": {
+    "inn": "241105961075",
+    "legalEntity": "ИП ВАРДАНЯН ВАРДАН АШОТОВИЧ",
+    "address": "Красноярский край, г Красноярск, ул Судостроительная, 25А",
+    "storeName": "ИП ВАРДАНЯН ВАРДАН АШОТОВИЧ",
+    "placeLat": 55.981968,
+    "placeLng": 92.827374,
+    "storeType": "offline",
+    "fiscalDriveNumber": "7380440801404819",
+    "idSp": "775458983"
+  },
+  "productName": "Вода природная питьевая «Лель», 2,0 л",
+  "status": "item_sold_receipt",
+  "warning": "ok",
+  "isPerishable": false,
+  "expiration": 15881781828,
+  "codeResolveData": {
+    "gtin": "04607031101148",
+    "cis": "5Mbl3,J&cdBSb",
+    "gsOne": true,
+    "verified": true,
+    "valid": true,
+    "codeCategory": "water",
+    "rawCode": "0104607031101148215Mbl3,J&cdBSb\u001d93GL0l",
+    "ais": {
+      "gtin": "04607031101148",
+      "serial": "5Mbl3,J&cdBSb",
+      "imitoEnd93": "GL0l"
+    },
+    "groups": [
+      13
+    ],
+    "found": true,
+    "country": 5,
+    "known": true,
+    "externalCodeType": "GS1_AISTR_SHORT",
+    "isBlocked": false
+  },
+  "catalogData": [
+    {
+      "good_id": 76468251,
+      "identified_by": [
+        {
+          "value": "4607031101148",
+          "type": "gtin",
+          "multiplier": 1,
+          "level": "trade-unit"
+        },
+        {
+          "value": "4607031101155",
+          "type": "gtin",
+          "multiplier": 4,
+          "level": "inner-pack"
+        }
+      ],
+      "good_name": "Вода природная питьевая «Лель», 2,0 л",
+      "is_kit": false,
+      "is_set": false,
+      "set_gtins": [],
+      "good_url": "https://национальный-каталог.рф/product/4607031101148-ru-voda-prirodnaya-pitevaya-lel",
+      "good_img": "https://национальный-каталог.рф/s3/med/678511547acdb2795a8fd80fd0ad383e.jpg",
+      "good_status": "published",
+      "create_date": "2021-06-09 11:46:32",
+      "update_date": "2025-04-25 12:21:25",
+      "producer_inn": "1901003094",
+      "producer_name": "АКЦИОНЕРНОЕ ОБЩЕСТВО \"АЯН\"",
+      "categories": [
+        {
+          "cat_id": 30387,
+          "cat_name": "Воды питьевые и минеральные"
+        },
+        {
+          "cat_id": 235978,
+          "cat_name": "11.07.11.121 Воды природные питьевые упакованные негазированные"
+        },
+        {
+          "cat_id": 238835,
+          "cat_name": "2201101100 Природные минеральные воды, негазированные"
+        }
+      ],
+      "brand_id": 1051911,
+      "brand_name": "\"АЯН\"™",
+      "good_images": [
+        {
+          "photo_type": "default",
+          "photo_date": "2023-03-22T04:49:21+03:00",
+          "photo_url": "https://национальный-каталог.рф/s3/med/678511547acdb2795a8fd80fd0ad383e.jpg",
+          "barcode": "4607031101148"
+        }
+      ],
+      "good_attrs": [
+        {
+          "attr_id": 71,
+          "attr_name": "Срок годности",
+          "attr_value": "10",
+          "attr_value_type": "мес.",
+          "attr_group_id": 7,
+          "attr_group_name": "Эксплуатация и условия хранения",
+          "value_id": 735442447,
+          "published_date": "2021-09-27T05:57:45+03:00"
+        },
+        {
+          "attr_id": 549,
+          "attr_name": "Метод газирования",
+          "attr_value": "НЕГАЗИРОВАННАЯ",
+          "attr_value_type": "",
+          "attr_group_id": 103,
+          "attr_group_name": "Потребительские свойства",
+          "value_id": 545117412,
+          "published_date": "2021-06-16T10:46:17+03:00"
+        },
+        {
+          "attr_id": 790,
+          "attr_name": "Мин. температура, С",
+          "attr_value": "5",
+          "attr_value_type": "",
+          "attr_group_id": 7,
+          "attr_group_name": "Эксплуатация и условия хранения",
+          "value_id": 735442453,
+          "published_date": "2021-09-27T05:57:45+03:00"
+        },
+        {
+          "attr_id": 820,
+          "attr_name": "Макс. температура, С",
+          "attr_value": "20",
+          "attr_value_type": "",
+          "attr_group_id": 7,
+          "attr_group_name": "Эксплуатация и условия хранения",
+          "value_id": 735442456,
+          "published_date": "2021-09-27T05:57:45+03:00"
+        },
+        {
+          "attr_id": 2473,
+          "attr_name": "Общая минерализация",
+          "attr_value": "0,10 — 0,50",
+          "attr_value_type": "г/ куб. дм",
+          "attr_group_id": 103,
+          "attr_group_name": "Потребительские свойства",
+          "value_id": 545117415,
+          "published_date": "2021-06-16T10:46:17+03:00"
+        },
+        {
+          "attr_id": 2478,
+          "attr_name": "Полное наименование товара",
+          "attr_value": "Вода природная питьевая «Лель», 2,0 л",
+          "attr_value_type": "",
+          "attr_group_id": 24,
+          "attr_group_name": "Идентификация товара",
+          "value_id": 545117376,
+          "published_date": "2021-06-16T10:46:17+03:00"
+        },
+        {
+          "attr_id": 2483,
+          "attr_name": "Состав",
+          "attr_value": "Кальций от 10 до 60 мг/дм3; магний от 2 до 20 мг/дм3; натрий от 20 до 100 мг/дм3; хлориды от 1 до 15 мг/дм3; сульфаты от 15 до 120 мг/дм3; гидрокарбонаты от 80 до 300 мг/дм3.",
+          "attr_value_type": "",
+          "attr_group_id": 26,
+          "attr_group_name": "Состав",
+          "value_id": 545117430,
+          "published_date": "2021-06-16T10:46:17+03:00"
+        },
+        {
+          "attr_id": 2487,
+          "attr_name": "Альтернативный срок годности",
+          "attr_value": "1",
+          "attr_value_type": "СУТКИ, после вскрытия",
+          "attr_group_id": 7,
+          "attr_group_name": "Эксплуатация и условия хранения",
+          "value_id": 735442462,
+          "published_date": "2021-09-27T05:57:45+03:00"
+        },
+        {
+          "attr_id": 2502,
+          "attr_name": "Изготовитель / Производственная площадка",
+          "attr_value": "Россия",
+          "attr_value_id": "",
+          "value_id": 735442480,
+          "attr_value_type": "RU",
+          "attr_group_id": 25,
+          "attr_group_name": "Идентификация Участников Оборота Товаров",
+          "published_date": "2021-09-27T05:57:45+03:00"
+        },
+        {
+          "attr_id": 2503,
+          "attr_name": "Производитель",
+          "attr_value": "АО \"АЯН\"",
+          "attr_value_id": "",
+          "value_id": 735442477,
+          "attr_value_type": "",
+          "attr_group_id": 25,
+          "attr_group_name": "Идентификация Участников Оборота Товаров",
+          "published_date": "2021-09-27T05:57:45+03:00"
+        },
+        {
+          "attr_id": 2504,
+          "attr_name": "Товарный знак",
+          "attr_value": "\"АЯН\"™",
+          "attr_value_id": 1051911,
+          "value_id": 545117388,
+          "attr_value_type": "",
+          "attr_group_id": 24,
+          "attr_group_name": "Идентификация товара",
+          "published_date": "2021-06-16T10:46:17+03:00"
+        },
+        {
+          "attr_id": 2630,
+          "attr_name": "Страна производства",
+          "attr_value": "Россия",
+          "attr_value_type": "",
+          "attr_group_id": 24,
+          "attr_group_name": "Идентификация товара",
+          "value_id": 545117385,
+          "published_date": "2021-06-16T10:46:17+03:00"
+        },
+        {
+          "attr_id": 2710,
+          "attr_name": "Тип упаковки",
+          "attr_value": "БУТЫЛКА",
+          "attr_value_type": "",
+          "attr_group_id": 14,
+          "attr_group_name": "Тип и материал упаковки",
+          "value_id": 545117391,
+          "published_date": "2021-06-16T10:46:17+03:00",
+          "gtin": "4607031101148",
+          "multiplier": "1.00",
+          "level": "trade-unit"
+        },
+        {
+          "attr_id": 2710,
+          "attr_name": "Тип упаковки",
+          "attr_value": "ТЕРМОУСАДОЧНАЯ/УСАДОЧНАЯ УПАКОВКА",
+          "attr_value_type": "",
+          "attr_group_id": 14,
+          "attr_group_name": "Тип и материал упаковки",
+          "value_id": 545117394,
+          "published_date": "2021-06-16T10:46:17+03:00",
+          "gtin": "4607031101155",
+          "multiplier": "4.00",
+          "level": "inner-pack"
+        },
+        {
+          "attr_id": 2713,
+          "attr_name": "Материал упаковки",
+          "attr_value": "ПОЛИЭТИЛЕНТЕРЕФТАЛАТ (ПЭТ/ПЭТФ)",
+          "attr_value_type": "",
+          "attr_group_id": 14,
+          "attr_group_name": "Тип и материал упаковки",
+          "value_id": 545117397,
+          "published_date": "2021-06-16T10:46:17+03:00",
+          "gtin": "4607031101148",
+          "multiplier": "1.00",
+          "level": "trade-unit"
+        },
+        {
+          "attr_id": 2713,
+          "attr_name": "Материал упаковки",
+          "attr_value": "НЕТ В СПРАВОЧНИКЕ",
+          "attr_value_type": "",
+          "attr_group_id": 14,
+          "attr_group_name": "Тип и материал упаковки",
+          "value_id": 545117400,
+          "published_date": "2021-06-16T10:46:17+03:00",
+          "gtin": "4607031101155",
+          "multiplier": "4.00",
+          "level": "inner-pack"
+        },
+        {
+          "attr_id": 2716,
+          "attr_name": "Заявленный объем",
+          "attr_value": "2",
+          "attr_value_type": "л",
+          "attr_group_id": 24,
+          "attr_group_name": "Идентификация товара",
+          "value_id": 545117382,
+          "published_date": "2021-06-16T10:46:17+03:00"
+        },
+        {
+          "attr_id": 3959,
+          "attr_name": "Группа ТНВЭД",
+          "attr_value": "2201",
+          "attr_value_type": "",
+          "attr_group_id": 22,
+          "attr_group_name": "Нормативно-сопроводительная документация",
+          "value_id": 545117442,
+          "published_date": "2021-06-16T10:46:17+03:00"
+        },
+        {
+          "attr_id": 3961,
+          "attr_name": "Код ОКПД2",
+          "attr_value": "11.07.11.121",
+          "attr_value_type": "",
+          "attr_group_id": 22,
+          "attr_group_name": "Нормативно-сопроводительная документация",
+          "value_id": 735442465,
+          "published_date": "2021-09-27T05:57:45+03:00"
+        },
+        {
+          "attr_id": 4404,
+          "attr_name": "ГОСТ / ТУ / СТО / Спецификация",
+          "attr_value": "11.07.11-011-05229807-2020",
+          "attr_value_type": "ТУ",
+          "attr_group_id": 22,
+          "attr_group_name": "Нормативно-сопроводительная документация",
+          "value_id": 735442468,
+          "published_date": "2021-09-27T05:57:45+03:00"
+        },
+        {
+          "attr_id": 4424,
+          "attr_name": "Наименование упаковки товара",
+          "attr_value": "Вода природная питьевая «Лель», 4Х2,0 л",
+          "attr_value_type": "",
+          "attr_group_id": 24,
+          "attr_group_name": "Идентификация товара",
+          "value_id": 545117379,
+          "published_date": "2021-06-16T10:46:17+03:00",
+          "gtin": "4607031101155",
+          "multiplier": "4.00",
+          "level": "inner-pack"
+        },
+        {
+          "attr_id": 13763,
+          "attr_name": "Идентификатор вложения в упаковку (GTIN)",
+          "attr_value": "4607031101148",
+          "attr_value_type": "",
+          "attr_group_id": 81,
+          "attr_group_name": "Содержимое упаковки",
+          "value_id": 545117454,
+          "published_date": "2021-06-16T10:46:17+03:00",
+          "gtin": "4607031101155",
+          "multiplier": "4.00",
+          "level": "inner-pack"
+        },
+        {
+          "attr_id": 13836,
+          "attr_name": "Номер технического регламента",
+          "attr_value": "ТР ЕАЭС 044/2017 \"О безопасности упакованной питьевой воды, включая природную минеральную воду\"",
+          "attr_value_type": "",
+          "attr_group_id": 22,
+          "attr_group_name": "Нормативно-сопроводительная документация",
+          "value_id": 735442471,
+          "published_date": "2021-09-27T05:57:45+03:00"
+        },
+        {
+          "attr_id": 13836,
+          "attr_name": "Номер технического регламента",
+          "attr_value": "ТР ТС 022/2011 \"Пищевая продукция в части ее маркировки\"",
+          "attr_value_type": "",
+          "attr_group_id": 22,
+          "attr_group_name": "Нормативно-сопроводительная документация",
+          "value_id": 3215460237,
+          "published_date": "2024-03-19T04:07:53+03:00"
+        },
+        {
+          "attr_id": 13836,
+          "attr_name": "Номер технического регламента",
+          "attr_value": "ТР ТС 021/2011 \"О безопасности пищевой продукции\"",
+          "attr_value_type": "",
+          "attr_group_id": 22,
+          "attr_group_name": "Нормативно-сопроводительная документация",
+          "value_id": 3215460240,
+          "published_date": "2024-03-19T04:07:53+03:00"
+        },
+        {
+          "attr_id": 13863,
+          "attr_name": "Макс. относительная влажность, %",
+          "attr_value": "85",
+          "attr_value_type": "",
+          "attr_group_id": 7,
+          "attr_group_name": "Эксплуатация и условия хранения",
+          "value_id": 735442459,
+          "published_date": "2021-09-27T05:57:45+03:00"
+        },
+        {
+          "attr_id": 13875,
+          "attr_name": "Суббренд",
+          "attr_value": "Лель",
+          "attr_value_type": "",
+          "attr_group_id": 24,
+          "attr_group_name": "Идентификация товара",
+          "value_id": 735442441,
+          "published_date": "2021-09-27T05:57:45+03:00"
+        },
+        {
+          "attr_id": 13933,
+          "attr_name": "Код ТНВЭД",
+          "attr_value": "2201101100",
+          "attr_value_type": "",
+          "attr_group_id": 22,
+          "attr_group_name": "Нормативно-сопроводительная документация",
+          "value_id": 545117448,
+          "published_date": "2021-06-16T10:46:17+03:00"
+        },
+        {
+          "attr_id": 15281,
+          "attr_name": "Тип продукта",
+          "attr_value": "ВОДА ПИТЬЕВАЯ ПРИРОДНАЯ",
+          "attr_value_type": "",
+          "attr_group_id": 103,
+          "attr_group_name": "Потребительские свойства",
+          "value_id": 545117406,
+          "published_date": "2021-06-16T10:46:17+03:00"
+        },
+        {
+          "attr_id": 15305,
+          "attr_name": "Продукция для детского питания",
+          "attr_value": "НЕТ",
+          "attr_value_type": "",
+          "attr_group_id": 103,
+          "attr_group_name": "Потребительские свойства",
+          "value_id": 545117421,
+          "published_date": "2021-06-16T10:46:17+03:00"
+        },
+        {
+          "attr_id": 15445,
+          "attr_name": "Номер скважины, наименование месторождения / участка / источника",
+          "attr_value": "№7С и №9С в районе с. Селиваниха Минусинского района, Красноярский край",
+          "attr_value_type": "",
+          "attr_group_id": 103,
+          "attr_group_name": "Потребительские свойства",
+          "value_id": 735442444,
+          "published_date": "2021-09-27T05:57:45+03:00"
+        },
+        {
+          "attr_id": 22284,
+          "attr_name": "Объём потребительской единицы",
+          "attr_value": "2",
+          "attr_value_type": "л",
+          "attr_group_id": 24,
+          "attr_group_name": "Идентификация товара",
+          "value_id": 735442438,
+          "published_date": "2021-09-27T05:57:45+03:00"
+        },
+        {
+          "attr_id": 22287,
+          "attr_name": "Срок годности товара",
+          "attr_value": "10",
+          "attr_value_type": "мес",
+          "attr_group_id": 7,
+          "attr_group_name": "Эксплуатация и условия хранения",
+          "value_id": 735442450,
+          "published_date": "2021-09-27T05:57:45+03:00"
+        },
+        {
+          "attr_id": 22290,
+          "attr_name": "Номер государственной регистрации товарного знака",
+          "attr_value": "561288",
+          "attr_value_type": "",
+          "attr_group_id": 1047,
+          "attr_group_name": "Сведения об интеллектуальной собственности",
+          "value_id": 735442474,
+          "published_date": "2021-09-27T05:57:45+03:00"
+        },
+        {
+          "attr_id": 23557,
+          "attr_name": "Декларация о соответствии",
+          "attr_value": "185053912",
+          "attr_value_type": "",
+          "attr_group_id": 1065,
+          "attr_group_name": "Разрешительная документация",
+          "value_id": 2797188195,
+          "published_date": "2025-04-25T12:21:25+03:00"
+        },
+        {
+          "attr_id": 23811,
+          "attr_name": "Автоприкрепление сведений по ДС/СС к кодам идентификации",
+          "attr_value": "ДА",
+          "attr_value_type": "",
+          "attr_group_id": 1065,
+          "attr_group_name": "Разрешительная документация",
+          "value_id": 2797188192,
+          "published_date": "2023-12-12T11:59:47+03:00"
+        }
+      ],
+      "good_reviews": [],
+      "good_reviews_count": 0,
+      "good_prices": [],
+      "is_tech_gtin": false,
+      "first_sign_date": "2021-06-16 10:46:17"
+    }
+  ],
+  "waterData": {
+    "codeData": {
+      "cis": "0104607031101148215Mbl3,J&cdBSb",
+      "gtin": "04607031101148",
+      "sgtin": "046070311011485Mbl3,J&cdBSb"
+    },
+    "tnvd": "2201101100",
+    "productName": "Вода природная питьевая «Лель», 2,0 л",
+    "producerInn": "1901003094",
+    "producerName": "АО \"АЯН\"",
+    "producedDate": 1759795200000,
+    "applicationDate": 1759889447283,
+    "name": "Вода природная питьевая «Лель», 2,0 л",
+    "brand": "\"АЯН\"",
+    "certDoc": {
+      "certDocType": "CONFORMITY_DECLARATION",
+      "number": "ЕАЭС N RU Д-RU.РА03.В.66411/25",
+      "date": 1744761600000,
+      "indx": 185053912
+    },
+    "certDocList": [
+      {
+        "certDocType": "CONFORMITY_DECLARATION",
+        "number": "ЕАЭС N RU Д-RU.РА03.В.66411/25",
+        "date": 1744761600000,
+        "indx": 185053912
+      }
+    ],
+    "status": "RETIRED",
+    "lastDocId": "118507380440801404819482",
+    "country": "RU",
+    "productProperty": {
+      "volumeTradeUnit": "2 л",
+      "volume": "2 л",
+      "productType": "ВОДА ПИТЬЕВАЯ ПРИРОДНАЯ",
+      "structure": "Кальций от 10 до 60 мг/дм3; магний от 2 до 20 мг/дм3; натрий от 20 до 100 мг/дм3; хлориды от 1 до 15 мг/дм3; сульфаты от 15 до 120 мг/дм3; гидрокарбонаты от 80 до 300 мг/дм3.",
+      "mineralization": "0,10 — 0,50 г/ куб. дм",
+      "carbonationMethod": "НЕГАЗИРОВАННАЯ",
+      "babyFoodProduct": "НЕТ",
+      "expireDuration": "10 мес",
+      "packType": "UNIT",
+      "emissionType": "LOCAL",
+      "producerInn": "1901003094",
+      "producedDate": 1759795200000,
+      "paymentGroup": 2
+    },
+    "cisInfo": {
+      "withdrawReason": "RETAIL",
+      "receiptDate": 1764446520000
+    },
+    "innerItems": {
+      "countChildren": 0
+    },
+    "introducedDate": 1759902759267,
+    "expireDate": 1786147200000,
+    "expirationDate": "2026-08-08T00:00:00Z",
+    "isPerishable": false,
+    "expiration": 15881781828,
+    "emergency": false,
+    "manufacturerName": "АО \"АЯН\"",
+    "markWithdraw": false,
+    "licences": true
+  },
+  "wrongDocs": false,
+  "emergency": false,
+  "statusV2": "item_sold_receipt"
+}

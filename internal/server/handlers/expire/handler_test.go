@@ -132,10 +132,68 @@ func TestExpired_WaterExpired(t *testing.T) {
 	}
 }
 
-func TestExpired_NotWater(t *testing.T) {
+func TestExpired_MilkWithExpireDate(t *testing.T) {
+	// Ответ от ЧЗ для молока со сроком годности
+	upstreamResp := map[string]any{
+		"checkDate": 1770277407433,
+		"category":  "milk",
+		"milkData": map[string]any{
+			"expireDate": 1782259200000, // 24 июня 2026
+		},
+	}
+	upstreamBody, _ := json.Marshal(upstreamResp)
+
+	restyClient := resty.New().
+		SetBaseURL("http://upstream.test").
+		SetTransport(roundTripFunc(func(r *http.Request) (*http.Response, error) {
+			return &http.Response{
+				StatusCode:    http.StatusOK,
+				Header:        http.Header{"Content-Type": []string{"application/json"}},
+				Body:          io.NopCloser(bytes.NewReader(upstreamBody)),
+				ContentLength: int64(len(upstreamBody)),
+				Request:       r,
+			}, nil
+		}))
+
+	app := newTestApp(t, restyClient)
+
+	req, _ := http.NewRequest("POST", "/api/v1/marking/expired", bytes.NewBufferString(`{"code":"0104607"}`))
+	req.Header.Set("Content-Type", "application/json")
+
+	res, err := app.Test(req, -1)
+	if err != nil {
+		t.Fatal(err)
+	}
+	defer res.Body.Close()
+
+	if res.StatusCode != http.StatusOK {
+		t.Fatalf("status = %d, want %d", res.StatusCode, http.StatusOK)
+	}
+
+	var result ExpireResponse
+	if err := json.NewDecoder(res.Body).Decode(&result); err != nil {
+		t.Fatal(err)
+	}
+
+	if !result.OK {
+		t.Errorf("ok = false, want true")
+	}
+	if result.Expired {
+		t.Errorf("expired = true, want false")
+	}
+	if !result.HasExpiration {
+		t.Errorf("has_expiration = false, want true")
+	}
+	if result.ExpireMs != 1782259200000 {
+		t.Errorf("expire_ms = %d, want 1782259200000", result.ExpireMs)
+	}
+}
+
+func TestExpired_NotSupportedCategory(t *testing.T) {
+	// Категория без поддержки (например, лекарства)
 	upstreamResp := map[string]any{
 		"checkDate": 1770262922750,
-		"category":  "milk",
+		"category":  "pharma",
 	}
 	upstreamBody, _ := json.Marshal(upstreamResp)
 

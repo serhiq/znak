@@ -12,7 +12,8 @@ import (
 	"poc-znak/internal/server/handlers/core"
 )
 
-// Handler обработчик для проверки срока годности
+// Handler обработчик для проверки срока годности.
+// Поддерживаемые категории: water (waterData.expireDate), milk (milkData.expireDate)
 type Handler struct {
 	logger *zap.Logger
 	resty  *resty.Client
@@ -38,6 +39,9 @@ type upstreamResponse struct {
 	WaterData *struct {
 		ExpireDate int64 `json:"expireDate"`
 	} `json:"waterData"`
+	MilkData *struct {
+		ExpireDate int64 `json:"expireDate"`
+	} `json:"milkData"`
 }
 
 func (h *Handler) expired(c *fiber.Ctx) error {
@@ -112,18 +116,15 @@ func (h *Handler) expired(c *fiber.Ctx) error {
 		return fiber.NewError(fiber.StatusBadGateway, "UPSTREAM_ERROR")
 	}
 
-	// Проверяем срок годности только для воды
-	// TODO: для других категорий срок годности может быть в других полях
+	// Проверяем срок годности для поддерживаемых категорий
 	result := ExpireResponse{OK: true}
 
-	if upResp.Category == "water" && upResp.WaterData != nil && upResp.WaterData.ExpireDate > 0 {
-		expireMs := upResp.WaterData.ExpireDate
+	expireMs := h.getExpireDate(&upResp)
+	if expireMs > 0 {
 		checkMs := upResp.CheckDate
 
 		// Perplexity: expireDate - это начало даты (00:00:00 UTC).
 		// Срок истекает в этот момент, товар годен строго до expireDate.
-		// Например: expireDate=1786147200000 = 2026-08-08 00:00:00 UTC
-		// Товар годен до 2026-08-07 23:59:59 UTC включительно.
 		secondsLeft := (expireMs - checkMs) / 1000
 		if secondsLeft < 0 {
 			secondsLeft = 0
@@ -143,7 +144,7 @@ func (h *Handler) expired(c *fiber.Ctx) error {
 			zap.Bool("expired", result.Expired),
 		)
 	} else {
-		// Для не-воды или отсутствия срока годности
+		// Для неподдерживаемых категорий или отсутствия срока годности
 		result.HasExpiration = false
 		h.logger.Info("expire: no expiration data",
 			zap.String("endpoint", endpoint),
@@ -154,4 +155,20 @@ func (h *Handler) expired(c *fiber.Ctx) error {
 	}
 
 	return c.Status(fiber.StatusOK).JSON(result)
+}
+
+// getExpireDate извлекает срок годности из ответа ЧЗ в зависимости от категории
+func (h *Handler) getExpireDate(resp *upstreamResponse) int64 {
+	switch resp.Category {
+	case "water":
+		if resp.WaterData != nil && resp.WaterData.ExpireDate > 0 {
+			return resp.WaterData.ExpireDate
+		}
+	case "milk":
+		if resp.MilkData != nil && resp.MilkData.ExpireDate > 0 {
+			return resp.MilkData.ExpireDate
+		}
+	}
+	// TODO: добавить другие категории (лекарства, и т.д.)
+	return 0
 }

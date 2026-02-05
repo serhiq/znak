@@ -1,0 +1,669 @@
+{
+  "id": 564908678,
+  "codeFounded": true,
+  "checkResult": true,
+  "code": "0104600605026533215rf<a(\u001d93saLh",
+  "checkDate": 1770277407433,
+  "category": "milk",
+  "salePointData": {
+    "inn": "241105961075",
+    "legalEntity": "ИП ВАРДАНЯН ВАРДАН АШОТОВИЧ",
+    "address": "Красноярский край, г Красноярск, ул Судостроительная, 25А",
+    "storeName": "ИП ВАРДАНЯН ВАРДАН АШОТОВИЧ",
+    "placeLat": 55.981968,
+    "placeLng": 92.827374,
+    "storeType": "offline",
+    "fiscalDriveNumber": "7380440801404819",
+    "idSp": "775458983"
+  },
+  "productName": "Простоквашино Молоко безлактозное ультрапастеризованное 1,5% 970мл",
+  "status": "item_sold_receipt",
+  "warning": "ok",
+  "isPerishable": false,
+  "expiration": 11981792567,
+  "codeResolveData": {
+    "gtin": "04600605026533",
+    "cis": "5rf<a(",
+    "gsOne": true,
+    "verified": true,
+    "valid": true,
+    "codeCategory": "milk",
+    "rawCode": "0104600605026533215rf<a(\u001d93saLh",
+    "ais": {
+      "gtin": "04600605026533",
+      "serial": "5rf<a(",
+      "imitoEnd93": "saLh"
+    },
+    "groups": [
+      8
+    ],
+    "found": true,
+    "country": 5,
+    "known": true,
+    "externalCodeType": "GS1_AISTR_SHORT",
+    "isBlocked": false
+  },
+  "catalogData": [
+    {
+      "good_id": 83749113,
+      "identified_by": [
+        {
+          "value": "4600605026533",
+          "type": "gtin",
+          "multiplier": 1,
+          "level": "trade-unit"
+        },
+        {
+          "value": "14600605026530",
+          "type": "gtin",
+          "multiplier": 12,
+          "level": "box"
+        }
+      ],
+      "good_name": "Простоквашино Молоко безлактозное ультрапастеризованное 1,5% 970мл",
+      "is_kit": false,
+      "is_set": false,
+      "set_gtins": [],
+      "good_url": "https://национальный-каталог.рф/product/4600605026533-ru-prostokvashino-moloko-bezlaktoznoe-ultrapasterizovannoe-15-970ml",
+      "good_status": "published",
+      "create_date": "2021-07-25 21:01:20",
+      "update_date": "2025-11-17 15:08:03",
+      "producer_inn": "7714626332",
+      "producer_name": "АКЦИОНЕРНОЕ ОБЩЕСТВО \"ЭЙЧ ЭНД ЭН\"",
+      "categories": [
+        {
+          "cat_id": 230988,
+          "cat_name": "Молочная продукция"
+        },
+        {
+          "cat_id": 234281,
+          "cat_name": "0401 Молоко и сливки, несгущенные и без добавления сахара или других подслащивающих веществ"
+        },
+        {
+          "cat_id": 236107,
+          "cat_name": "10.51.11.129 Молоко питьевое ультрапастеризованное (ультравысокотемпературно-обработанное) прочее"
+        }
+      ],
+      "brand_id": 2223,
+      "brand_name": "Простоквашино",
+      "good_images": [],
+      "good_attrs": [
+        {
+          "attr_id": 13,
+          "attr_name": "Происхождение сырья",
+          "attr_value": "КОРОВА",
+          "attr_value_type": "",
+          "attr_group_id": 103,
+          "attr_group_name": "Потребительские свойства",
+          "value_id": 624254085,
+          "published_date": "2021-07-27T22:42:16+03:00"
+        },
+        {
+          "attr_id": 14,
+          "attr_name": "Жирность, %",
+          "attr_value": "1.5%",
+          "attr_value_type": "",
+          "attr_group_id": 103,
+          "attr_group_name": "Потребительские свойства",
+          "value_id": 624254088,
+          "published_date": "2021-07-27T22:42:16+03:00"
+        },
+        {
+          "attr_id": 2478,
+          "attr_name": "Полное наименование товара",
+          "attr_value": "Простоквашино Молоко безлактозное ультрапастеризованное 1,5% 970мл",
+          "attr_value_type": "",
+          "attr_group_id": 24,
+          "attr_group_name": "Идентификация товара",
+          "value_id": 624254064,
+          "published_date": "2022-03-20T12:37:28+03:00"
+        },
+        {
+          "attr_id": 2483,
+          "attr_name": "Состав",
+          "attr_value": "Молоко нормализованное",
+          "attr_value_type": "",
+          "attr_group_id": 26,
+          "attr_group_name": "Состав",
+          "value_id": 624254097,
+          "published_date": "2021-07-27T22:42:16+03:00"
+        },
+        {
+          "attr_id": 2504,
+          "attr_name": "Товарный знак",
+          "attr_value": "Простоквашино",
+          "attr_value_id": 2223,
+          "value_id": 624254073,
+          "attr_value_type": "",
+          "attr_group_id": 24,
+          "attr_group_name": "Идентификация товара",
+          "published_date": "2021-07-27T22:42:16+03:00"
+        },
+        {
+          "attr_id": 2630,
+          "attr_name": "Страна производства",
+          "attr_value": "Россия",
+          "attr_value_type": "",
+          "attr_group_id": 24,
+          "attr_group_name": "Идентификация товара",
+          "value_id": 624256206,
+          "published_date": "2021-07-27T22:50:12+03:00"
+        },
+        {
+          "attr_id": 2710,
+          "attr_name": "Тип упаковки",
+          "attr_value": "НЕТ В СПРАВОЧНИКЕ",
+          "attr_value_type": "",
+          "attr_group_id": 14,
+          "attr_group_name": "Тип и материал упаковки",
+          "value_id": 624254076,
+          "published_date": "2021-07-27T22:42:16+03:00",
+          "gtin": "4600605026533",
+          "multiplier": "1.00",
+          "level": "trade-unit"
+        },
+        {
+          "attr_id": 2713,
+          "attr_name": "Материал упаковки",
+          "attr_value": "НЕТ В СПРАВОЧНИКЕ",
+          "attr_value_type": "",
+          "attr_group_id": 14,
+          "attr_group_name": "Тип и материал упаковки",
+          "value_id": 624254079,
+          "published_date": "2021-07-27T22:42:16+03:00",
+          "gtin": "4600605026533",
+          "multiplier": "1.00",
+          "level": "trade-unit"
+        },
+        {
+          "attr_id": 3959,
+          "attr_name": "Группа ТНВЭД",
+          "attr_value": "0401",
+          "attr_value_type": "",
+          "attr_group_id": 22,
+          "attr_group_name": "Нормативно-сопроводительная документация",
+          "value_id": 624254103,
+          "published_date": "2021-07-27T22:42:16+03:00"
+        },
+        {
+          "attr_id": 3961,
+          "attr_name": "Код ОКПД2",
+          "attr_value": "10.51.11.129",
+          "attr_value_type": "",
+          "attr_group_id": 22,
+          "attr_group_name": "Нормативно-сопроводительная документация",
+          "value_id": 624256209,
+          "published_date": "2021-07-27T22:50:12+03:00"
+        },
+        {
+          "attr_id": 4424,
+          "attr_name": "Наименование упаковки товара",
+          "attr_value": "Простоквашино Молоко безлактозное ультрапаст 1,5% 970мл Combiblock 12X",
+          "attr_value_type": "",
+          "attr_group_id": 24,
+          "attr_group_name": "Идентификация товара",
+          "value_id": 624254067,
+          "published_date": "2021-07-27T22:42:16+03:00",
+          "gtin": "14600605026530",
+          "multiplier": "12.00",
+          "level": "box"
+        },
+        {
+          "attr_id": 5821,
+          "attr_name": "Идентификатор товара в ФГИС ВетИС (GUID ProductItem)",
+          "attr_value": "be7827e8-921b-4ab9-a4dd-81570dd283a3",
+          "attr_value_type": "",
+          "attr_group_id": 84,
+          "attr_group_name": "ФГИС ВетИС",
+          "value_id": 624256212,
+          "published_date": "2021-07-27T22:50:12+03:00"
+        },
+        {
+          "attr_id": 13763,
+          "attr_name": "Идентификатор вложения в упаковку (GTIN)",
+          "attr_value": "4600605026533",
+          "attr_value_type": "",
+          "attr_group_id": 81,
+          "attr_group_name": "Содержимое упаковки",
+          "value_id": 624254142,
+          "published_date": "2021-07-27T22:42:16+03:00",
+          "gtin": "14600605026530",
+          "multiplier": "12.00",
+          "level": "box"
+        },
+        {
+          "attr_id": 13933,
+          "attr_name": "Код ТНВЭД",
+          "attr_value": "0401201109",
+          "attr_value_type": "",
+          "attr_group_id": 22,
+          "attr_group_name": "Нормативно-сопроводительная документация",
+          "value_id": 624254106,
+          "published_date": "2021-07-27T22:42:16+03:00"
+        },
+        {
+          "attr_id": 15281,
+          "attr_name": "Тип продукта",
+          "attr_value": "МОЛОКО",
+          "attr_value_type": "",
+          "attr_group_id": 103,
+          "attr_group_name": "Потребительские свойства",
+          "value_id": 624254082,
+          "published_date": "2022-07-14T07:05:20+03:00"
+        },
+        {
+          "attr_id": 15305,
+          "attr_name": "Продукция для детского питания",
+          "attr_value": "НЕТ",
+          "attr_value_type": "",
+          "attr_group_id": 103,
+          "attr_group_name": "Потребительские свойства",
+          "value_id": 624254091,
+          "published_date": "2021-07-27T22:42:16+03:00"
+        },
+        {
+          "attr_id": 15448,
+          "attr_name": "Заявленный объём / вес нетто",
+          "attr_value": "970",
+          "attr_value_type": "мл",
+          "attr_group_id": 24,
+          "attr_group_name": "Идентификация товара",
+          "value_id": 624254070,
+          "published_date": "2021-07-27T22:42:16+03:00"
+        },
+        {
+          "attr_id": 15653,
+          "attr_name": "Подлежит ветеринарному контролю (надзору)",
+          "attr_value": "ДА",
+          "attr_value_type": "",
+          "attr_group_id": 1024,
+          "attr_group_name": "Данные для ФГИС ВетИС",
+          "value_id": 624254109,
+          "published_date": "2021-07-27T22:42:16+03:00"
+        },
+        {
+          "attr_id": 15894,
+          "attr_name": "Владелец торговой марки",
+          "attr_value": "c342ea01-8f25-4025-9e5e-1d2d973915d0",
+          "attr_value_type": "",
+          "attr_group_id": 84,
+          "attr_group_name": "ФГИС ВетИС",
+          "value_id": 624254139,
+          "published_date": "2021-07-27T22:42:16+03:00"
+        },
+        {
+          "attr_id": 15897,
+          "attr_name": "Специализированная пищевая продукция",
+          "attr_value": "НЕТ",
+          "attr_value_type": "",
+          "attr_group_id": 103,
+          "attr_group_name": "Потребительские свойства",
+          "value_id": 624254094,
+          "published_date": "2021-07-27T22:42:16+03:00"
+        },
+        {
+          "attr_id": 15952,
+          "attr_name": "Тип продукции",
+          "attr_value": "Пищевые продукты",
+          "attr_value_type": "",
+          "attr_group_id": 1024,
+          "attr_group_name": "Данные для ФГИС ВетИС",
+          "value_id": 624254112,
+          "published_date": "2021-07-27T22:42:16+03:00"
+        },
+        {
+          "attr_id": 15955,
+          "attr_name": "Продукция",
+          "attr_value": "Молоко и молочная продукция",
+          "attr_value_type": "",
+          "attr_group_id": 1024,
+          "attr_group_name": "Данные для ФГИС ВетИС",
+          "value_id": 624254115,
+          "published_date": "2021-07-27T22:42:16+03:00"
+        },
+        {
+          "attr_id": 15958,
+          "attr_name": "Вид продукции",
+          "attr_value": "безлактозные молоко, сливки",
+          "attr_value_type": "",
+          "attr_group_id": 1024,
+          "attr_group_name": "Данные для ФГИС ВетИС",
+          "value_id": 624254118,
+          "published_date": "2021-07-27T22:42:16+03:00"
+        },
+        {
+          "attr_id": 15961,
+          "attr_name": "Категория продукции",
+          "attr_value": "Готовая продукция",
+          "attr_value_type": "",
+          "attr_group_id": 1024,
+          "attr_group_name": "Данные для ФГИС ВетИС",
+          "value_id": 624254121,
+          "published_date": "2021-07-27T22:42:16+03:00"
+        },
+        {
+          "attr_id": 15964,
+          "attr_name": "ХС-производитель",
+          "attr_value": "c342ea01-8f25-4025-9e5e-1d2d973915d0",
+          "attr_value_type": "",
+          "attr_group_id": 84,
+          "attr_group_name": "ФГИС ВетИС",
+          "value_id": 624254127,
+          "published_date": "2021-07-27T22:42:16+03:00"
+        },
+        {
+          "attr_id": 15967,
+          "attr_name": "Предприятие-производитель",
+          "attr_value": "4595c285-9115-42de-85d6-6ef0db5fc75a",
+          "attr_value_type": "",
+          "attr_group_id": 84,
+          "attr_group_name": "ФГИС ВетИС",
+          "value_id": 624254130,
+          "published_date": "2021-07-27T22:42:16+03:00"
+        },
+        {
+          "attr_id": 15967,
+          "attr_name": "Предприятие-производитель",
+          "attr_value": "8586d433-6038-4dde-a5aa-d5b7217b0c5b",
+          "attr_value_type": "",
+          "attr_group_id": 84,
+          "attr_group_name": "ФГИС ВетИС",
+          "value_id": 1241724633,
+          "published_date": "2022-08-04T13:12:01+03:00"
+        },
+        {
+          "attr_id": 15967,
+          "attr_name": "Предприятие-производитель",
+          "attr_value": "3d21cbe5-6275-f579-9ade-cf089fea53a1",
+          "attr_value_type": "",
+          "attr_group_id": 84,
+          "attr_group_name": "ФГИС ВетИС",
+          "value_id": 2524041538,
+          "published_date": "2023-08-18T15:59:05+03:00"
+        },
+        {
+          "attr_id": 15970,
+          "attr_name": "Массовая доля белка, %",
+          "attr_value": "2.9",
+          "attr_value_type": "Точное значение",
+          "attr_group_id": 84,
+          "attr_group_name": "ФГИС ВетИС",
+          "value_id": 624254133,
+          "published_date": "2023-08-17T11:31:10+03:00"
+        },
+        {
+          "attr_id": 15970,
+          "attr_name": "Массовая доля белка, %",
+          "attr_value": "3.3",
+          "attr_value_type": "Точное значение",
+          "attr_group_id": 84,
+          "attr_group_name": "ФГИС ВетИС",
+          "value_id": 2520237013,
+          "published_date": "2023-08-17T11:31:10+03:00"
+        },
+        {
+          "attr_id": 15973,
+          "attr_name": "ГОСТ",
+          "attr_value": "НЕТ СООТВЕТСТВИЯ",
+          "attr_value_type": "---",
+          "attr_group_id": 1024,
+          "attr_group_name": "Данные для ФГИС ВетИС",
+          "value_id": 624254124,
+          "published_date": "2021-07-27T22:42:16+03:00"
+        },
+        {
+          "attr_id": 15976,
+          "attr_name": "Массовая доля жира, %",
+          "attr_value": "1.5",
+          "attr_value_type": "Точное значение",
+          "attr_group_id": 84,
+          "attr_group_name": "ФГИС ВетИС",
+          "value_id": 624254136,
+          "published_date": "2021-07-27T22:42:16+03:00"
+        },
+        {
+          "attr_id": 21500,
+          "attr_name": "Срок хранения до 40 суток (включительно)",
+          "attr_value": "НЕТ",
+          "attr_value_type": "",
+          "attr_group_id": 7,
+          "attr_group_name": "Эксплуатация и условия хранения",
+          "value_id": 624254100,
+          "published_date": "2021-07-27T22:42:16+03:00"
+        },
+        {
+          "attr_id": 22269,
+          "attr_name": "Товар с переменным количеством",
+          "attr_value": "НЕТ",
+          "attr_value_type": "",
+          "attr_group_id": 24,
+          "attr_group_name": "Идентификация товара",
+          "value_id": 1041501177,
+          "published_date": "2022-03-12T20:09:31+03:00"
+        },
+        {
+          "attr_id": 23557,
+          "attr_name": "Декларация о соответствии",
+          "attr_value": "572712",
+          "attr_value_type": "",
+          "attr_group_id": 1065,
+          "attr_group_name": "Разрешительная документация",
+          "value_id": 2527207249,
+          "published_date": "2023-08-21T16:17:54+03:00"
+        },
+        {
+          "attr_id": 23557,
+          "attr_name": "Декларация о соответствии",
+          "attr_value": "5865012",
+          "attr_value_type": "",
+          "attr_group_id": 1065,
+          "attr_group_name": "Разрешительная документация",
+          "value_id": 2585832343,
+          "published_date": "2023-09-15T11:23:16+03:00"
+        },
+        {
+          "attr_id": 23557,
+          "attr_name": "Декларация о соответствии",
+          "attr_value": "5908212",
+          "attr_value_type": "",
+          "attr_group_id": 1065,
+          "attr_group_name": "Разрешительная документация",
+          "value_id": 2601472141,
+          "published_date": "2023-09-22T08:43:56+03:00"
+        },
+        {
+          "attr_id": 23557,
+          "attr_name": "Декларация о соответствии",
+          "attr_value": "5918212",
+          "attr_value_type": "",
+          "attr_group_id": 1065,
+          "attr_group_name": "Разрешительная документация",
+          "value_id": 2603062330,
+          "published_date": "2023-09-22T15:36:00+03:00"
+        },
+        {
+          "attr_id": 23557,
+          "attr_name": "Декларация о соответствии",
+          "attr_value": "5918312",
+          "attr_value_type": "",
+          "attr_group_id": 1065,
+          "attr_group_name": "Разрешительная документация",
+          "value_id": 2603585005,
+          "published_date": "2023-09-22T23:56:47+03:00"
+        },
+        {
+          "attr_id": 23557,
+          "attr_name": "Декларация о соответствии",
+          "attr_value": "239029612",
+          "attr_value_type": "",
+          "attr_group_id": 1065,
+          "attr_group_name": "Разрешительная документация",
+          "value_id": 9153997151,
+          "published_date": "2025-07-10T10:26:22+03:00"
+        },
+        {
+          "attr_id": 23557,
+          "attr_name": "Декларация о соответствии",
+          "attr_value": "438753712",
+          "attr_value_type": "",
+          "attr_group_id": 1065,
+          "attr_group_name": "Разрешительная документация",
+          "value_id": 10410887289,
+          "published_date": "2025-11-17T15:08:03+03:00"
+        },
+        {
+          "attr_id": 23811,
+          "attr_name": "Автоприкрепление сведений по ДС/СС к кодам идентификации",
+          "attr_value": "ДА",
+          "attr_value_type": "",
+          "attr_group_id": 1065,
+          "attr_group_name": "Разрешительная документация",
+          "value_id": 2601472138,
+          "published_date": "2023-09-22T08:43:56+03:00"
+        },
+        {
+          "attr_id": 23688,
+          "attr_name": "Плотность",
+          "attr_value": "1.0309278350516",
+          "attr_value_type": "г/см³",
+          "attr_group_id": 24,
+          "attr_group_name": "Идентификация товара",
+          "value_id": 3078732441,
+          "published_date": "2024-02-28T17:54:21+03:00"
+        },
+        {
+          "attr_id": 22464,
+          "attr_name": "Срок и условия хранения",
+          "attr_value": "При температуре хранения от 2°C до 25°С -180 суток",
+          "attr_value_type": "1",
+          "attr_group_id": 7,
+          "attr_group_name": "Эксплуатация и условия хранения",
+          "value_id": 9098277161,
+          "published_date": "2025-07-07T10:18:36+03:00"
+        }
+      ],
+      "good_reviews": [],
+      "good_reviews_count": 0,
+      "good_prices": [],
+      "is_tech_gtin": false,
+      "first_sign_date": "2021-07-27 22:42:18"
+    }
+  ],
+  "milkData": {
+    "codeData": {
+      "cis": "0104600605026533215rf<a(",
+      "gtin": "04600605026533",
+      "sgtin": "046006050265335rf<a("
+    },
+    "tnvd": "0401201109",
+    "productName": "Простоквашино Молоко безлактозное ультрапастеризованное 1,5% 970мл",
+    "producerName": "АО \"ЭЙЧ ЭНД ЭН\"",
+    "producedDate": 1766707200000,
+    "introducedDate": 1766743205713,
+    "applicationDate": 1766741167092,
+    "brand": "Простоквашино",
+    "certDoc": {
+      "certDocType": "CONFORMITY_DECLARATION",
+      "number": "ЕАЭС N RU Д-RU.РА10.В.38294/25",
+      "date": 1762992000000,
+      "indx": 438753712
+    },
+    "certDocList": [
+      {
+        "certDocType": "CONFORMITY_DECLARATION",
+        "number": "ЕАЭС N RU Д-RU.РА10.В.38294/25",
+        "date": 1762992000000,
+        "indx": 438753712
+      },
+      {
+        "certDocType": "CONFORMITY_DECLARATION",
+        "number": "ЕАЭС N RU Д-RU.РА07.В.65893/23",
+        "date": 1695340800000,
+        "indx": 5918312
+      },
+      {
+        "certDocType": "CONFORMITY_DECLARATION",
+        "number": "ЕАЭС N RU Д-RU.РА07.В.66097/23",
+        "date": 1695340800000,
+        "indx": 5918212
+      },
+      {
+        "certDocType": "CONFORMITY_DECLARATION",
+        "number": "ЕАЭС N RU Д-RU.РА07.В.48252/23",
+        "date": 1694649600000,
+        "indx": 5865012
+      },
+      {
+        "certDocType": "CONFORMITY_DECLARATION",
+        "number": "ЕАЭС N RU Д-RU.СП28.В.13289/20",
+        "date": 1605657600000,
+        "indx": 572712
+      },
+      {
+        "certDocType": "CONFORMITY_DECLARATION",
+        "number": "ЕАЭС N RU Д-RU.РА05.В.46224/25",
+        "date": 1750982400000,
+        "indx": 239029612
+      },
+      {
+        "certDocType": "CONFORMITY_DECLARATION",
+        "number": "ЕАЭС N RU Д-RU.РА07.В.63304/23",
+        "date": 1695254400000,
+        "indx": 5908212
+      }
+    ],
+    "status": "RETIRED",
+    "country": "RU",
+    "productProperty": {
+      "emissionType": "LOCAL",
+      "packType": "UNIT",
+      "fat": "1.5",
+      "structure": "Молоко нормализованное",
+      "volumeWeight": "970 мл",
+      "producerInn": "7714626332",
+      "paymentGroup": 2
+    },
+    "prVetDocumentLink": "https://mercury.vetrf.ru/pub/operatorui?_action=findVetDocumentFormByUuid&uuid=a37d4b90-a6f2-4c13-95e1-26f02d52f32d",
+    "prVetDocument": "a37d4b90-a6f2-4c13-95e1-26f02d52f32d",
+    "innerItems": {
+      "countChildren": 0
+    },
+    "cisInfo": {
+      "withdrawReason": "RETAIL",
+      "receiptDate": 1769952960000
+    },
+    "isRb": false,
+    "expireDate": 1782259200000,
+    "expirationDate": "2026-06-24T00:00:00.000Z",
+    "isPerishable": false,
+    "expiration": 11981792567,
+    "lastDocId": "241837380440801404819482",
+    "vsdStatus": "CONFIRMED",
+    "markWithdraw": true,
+    "manufacturerName": "АО \"ЭЙЧ ЭНД ЭН\""
+  },
+  "expirations": [
+    {
+      "gtin": "04600605026533",
+      "showDetails": false,
+      "showIcons": false,
+      "showTimer": true,
+      "expirationDescription": [
+        {
+          "order": 10,
+          "icon": "ok",
+          "expiration": "Годен ещё больше 4 месяцев",
+          "conditions": "До 24 июня 2026",
+          "timer": {
+            "percent": 77,
+            "color": "green",
+            "text": "77%"
+          }
+        }
+      ]
+    }
+  ],
+  "wrongDocs": false,
+  "vsdStatus": "CONFIRMED",
+  "statusV2": "item_sold_receipt"
+}

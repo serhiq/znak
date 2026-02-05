@@ -24,3 +24,34 @@ Content-Type: application/json
 ### 3. Прямой запрос к upstream (для сравнения)
 GET https://mobile.api.crpt.ru/mobile/check?code=%1D0104607031101148215Mbl3%2CJ%26cdBSb%1D93GL0l
 Accept: application/json
+
+###
+
+### --- МОЛОЧНАЯ ПРОДУКЦИЯ ---
+### Примеры для молока (GTIN: 4600605026533)
+
+###
+
+### 4. Проверка кода молока (passthrough)
+POST http://localhost:3000/api/v1/marking/check
+Content-Type: application/json
+
+{
+  "code": "\u001D0104600605026533215rf<a(\u001D93saLh"
+}
+
+###
+
+### 5. Проверка срока годности молока
+POST http://localhost:3000/api/v1/marking/expired
+Content-Type: application/json
+
+{
+  "code": "\u001D0104600605026533215rf<a(\u001D93saLh"
+}
+
+###
+
+### 6. Прямой запрос к upstream (молоко, для изучения структуры ответа)
+GET https://mobile.api.crpt.ru/mobile/check?code=%1D0104600605026533215rf%3Ca%28%1D93saLh
+Accept: application/json
