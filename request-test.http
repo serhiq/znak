@@ -1,0 +1,66 @@
+### Тестовые сценарии (граничные случаи и ошибки)
+### =============================================
+
+### --- /check endpoint ---
+
+### 400: пустой код
+POST http://localhost:3000/api/v1/marking/check
+Content-Type: application/json
+
+{
+  "code": ""
+}
+
+###
+
+### 400: отсутствует поле code
+POST http://localhost:3000/api/v1/marking/check
+Content-Type: application/json
+
+{}
+
+###
+
+### 400: невалидный JSON
+POST http://localhost:3000/api/v1/marking/check
+Content-Type: application/json
+
+{invalid json
+
+###
+
+### OK: код с пробелами (проверка trim)
+POST http://localhost:3000/api/v1/marking/check
+Content-Type: application/json
+
+{
+  "code": "  0104601234567890215ABC123  "
+}
+
+###
+
+### OK: обычный GTIN+Serial
+POST http://localhost:3000/api/v1/marking/check
+Content-Type: application/json
+
+{
+  "code": "0104601234567890215ABC123"
+}
+
+### --- /expired endpoint ---
+
+### 400: пустой код
+POST http://localhost:3000/api/v1/marking/expired
+Content-Type: application/json
+
+{}
+
+###
+
+### OK: просроченная вода (возвращает expired=true)
+POST http://localhost:3000/api/v1/marking/expired
+Content-Type: application/json
+
+{
+  "code": "\u001D0104607031101148215Mbl3,J&cdBSb\u001D93GL0l"
+}

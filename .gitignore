@@ -1,0 +1,15 @@
+# IDE
+.idea/
+*.iml
+
+# Binaries
+poc-znak
+*.exe
+
+# Test coverage
+coverage.out
+coverage.html
+
+# OS
+.DS_Store
+Thumbs.db

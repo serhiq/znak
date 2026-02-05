@@ -1,0 +1,26 @@
+### Простые успешные запросы
+### ======================
+
+### 1. Проверка кода (passthrough raw JSON)
+POST http://localhost:3000/api/v1/marking/check
+Content-Type: application/json
+
+{
+  "code": "\u001D0104607031101148215Mbl3,J&cdBSb\u001D93GL0l"
+}
+
+###
+
+### 2. Проверка срока годности воды
+POST http://localhost:3000/api/v1/marking/expired
+Content-Type: application/json
+
+{
+  "code": "\u001D0104607031101148215Mbl3,J&cdBSb\u001D93GL0l"
+}
+
+###
+
+### 3. Прямой запрос к upstream (для сравнения)
+GET https://mobile.api.crpt.ru/mobile/check?code=%1D0104607031101148215Mbl3%2CJ%26cdBSb%1D93GL0l
+Accept: application/json
